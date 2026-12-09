@@ -1,16 +1,21 @@
-## Hi there 👋
+<img align="right" width="220" src="https://github.com/user-attachments/assets/a2a97048-5ae9-4b51-a08f-6d334915683f" />
 
-<!--
-**Lifaryk/Lifaryk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `lifaryk@void`
 
-Here are some ideas to get you started:
+**13 y.o.** developer & Linux enthusiast.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**  
+![Linux](https://img.shields.io/badge/Linux-21262d?style=flat&logo=linux&logoColor=FCC624)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-21262d?style=flat&logo=archlinux&logoColor=1793D1)
+![Void Linux](https://img.shields.io/badge/Void%20Linux-21262d?style=flat&logo=voidlinux&logoColor=478061)
+![Python](https://img.shields.io/badge/Python-21262d?style=flat&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-21262d?style=flat&logo=fastapi&logoColor=009688)
+![Java](https://img.shields.io/badge/Java-21262d?style=flat&logo=openjdk&logoColor=ED8B00)
+![Bash](https://img.shields.io/badge/Bash-21262d?style=flat&logo=gnubash&logoColor=4EAA25)
+
+**Stats**  
+![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FLifaryk&query=%24.public_repos&label=repos&labelColor=21262d&color=2ea44f&style=flat&logo=github)
+![Commits Monthly](https://badges.pufler.dev/commits/monthly/Lifaryk?style=flat&logo=github&color=2ea44f)
+![Commits All](https://badges.pufler.dev/commits/all/Lifaryk?style=flat&logo=git&color=1f6feb)
+
+<br clear="right" />
