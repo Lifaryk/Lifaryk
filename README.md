@@ -1,4 +1,4 @@
-<img align="right" width="220" src="https://github.com/user-attachments/assets/a2a97048-5ae9-4b51-a08f-6d334915683f" />
+<img align="right" width="280" src="https://github.com/user-attachments/assets/a2a97048-5ae9-4b51-a08f-6d334915683f" />
 
 ### `lifaryk@void`
 
@@ -18,4 +18,7 @@
 ![Commits Monthly](https://badges.pufler.dev/commits/monthly/Lifaryk?style=flat&logo=github&color=2ea44f)
 ![Commits All](https://badges.pufler.dev/commits/all/Lifaryk?style=flat&logo=git&color=1f6feb)
 
+**Links**  
+[![Website](https://img.shields.io/badge/lifaryk.eu.cc-21262d?style=flat&logo=github&logoColor=58a6ff)](https://lifaryk.eu.cc)
+[![Bio Repo](https://img.shields.io/badge/Lifaryk%2Fbio-21262d?style=flat&logo=github&logoColor=white)](https://github.com/Lifaryk/bio)
 <br clear="right" />
