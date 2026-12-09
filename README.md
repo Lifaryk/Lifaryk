@@ -2,7 +2,7 @@
 
 ### `lifaryk@void`
 
-**13 y.o.** developer & Linux enthusiast.  
+13 y.o. developer & Linux enthusiast.  
 
 **Stack**  
 ![Linux](https://img.shields.io/badge/Linux-21262d?style=flat&logo=linux&logoColor=FCC624)
