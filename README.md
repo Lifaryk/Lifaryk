@@ -15,8 +15,7 @@
 
 **Stats**  
 ![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FLifaryk&query=%24.public_repos&label=repos&labelColor=21262d&color=2ea44f&style=flat&logo=github)
-![Commits Monthly](https://badges.pufler.dev/commits/monthly/Lifaryk?style=flat&logo=github&color=2ea44f)
-![Commits All](https://badges.pufler.dev/commits/all/Lifaryk?style=flat&logo=git&color=1f6feb)
+![Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2FLifaryk%3Fy%3Dlast&query=%24.total.lastYear&label=contributions&labelColor=21262d&color=2ea44f&style=flat&logo=github)
 
 **Links**  
 [![Website](https://img.shields.io/badge/lifaryk.eu.cc-21262d?style=flat&logo=github&logoColor=58a6ff)](https://lifaryk.eu.cc)
