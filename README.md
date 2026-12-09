@@ -1,4 +1,4 @@
-<img align="right" width="280" src="https://github.com/user-attachments/assets/a2a97048-5ae9-4b51-a08f-6d334915683f" />
+<img align="right" width="270" src="https://github.com/user-attachments/assets/a2a97048-5ae9-4b51-a08f-6d334915683f" />
 
 ### `lifaryk@void`
 
